@@ -1,0 +1,41 @@
+{
+  "name": "dsh-prompt-inject-nyaa",
+  "version": "1.0.0",
+  "description": "Zero-dependency system-prompt injection for DeepSeek Harness (dsh) 0.2.2 — one command installs the plugin and a default prompt file that can be edited live, no restart needed.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-prompt-inject-nyaa": "bin/install.js"
+  },
+  "files": [
+    "lib",
+    "bin",
+    "prompt",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "prompt-injection",
+    "system-prompt"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nyaa-hermes/dsh-prompt-inject-nyaa.git"
+  },
+  "homepage": "https://github.com/nyaa-hermes/dsh-prompt-inject-nyaa",
+  "bugs": {
+    "url": "https://github.com/nyaa-hermes/dsh-prompt-inject-nyaa/issues"
+  },
+  "author": "nyaa-hermes",
+  "license": "MIT"
+}
